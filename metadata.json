@@ -1,0 +1,6 @@
+{
+  "name": "Nova Browser",
+  "description": "A privacy-focused native Android browser featuring WebView multi-tab browsing, ad and tracker blocking, SOCKS5 proxy routing, WireGuard/OpenVPN tunnel support, and isolated browser profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

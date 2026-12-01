@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Nova Browser</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_vpn">VPN</string>
+    <string name="nav_proxy">Proxy</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="omnibox_placeholder">Search Google or type URL</string>
+    <string name="incognito_banner">Incognito Mode — History is not saved</string>
+    <string name="vpn_notification_channel">VPN Tunnel Status</string>
+    <string name="vpn_notification_title">Nova VPN Tunnel</string>
+    <string name="privacy_promise">Nova Browser never collects, logs, or transmits your browsing history.</string>
+</resources>
